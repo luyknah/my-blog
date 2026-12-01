@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>찍은 뒤에 각도를 바꾼다 — 삼성 갤럭시 '리컴포즈' 개발 중</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: "Inter", -apple-system, sans-serif; margin: 0; color: #000; background: #fff; line-height: 1.5; font-size: 16px; }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 64px 20px 80px; }
+    h1 { font-size: 40px; font-weight: 700; line-height: 1.1; letter-spacing: -1px; margin: 0 0 12px; }
+    .date { color: #a39e98; font-size: 14px; margin-bottom: 24px; }
+    p { color: #31302e; }
+    .hero { width: 100%; border-radius: 16px; margin: 8px 0 24px; display: block; }
+    ul { background: #f6f5f4; border: 1px solid #e6e6e6; border-radius: 16px; padding: 20px 20px 20px 44px; }
+    li { margin-bottom: 8px; }
+    .source { margin-top: 32px; padding-top: 16px; border-top: 1px solid #e6e6e6; font-size: 14px; color: #615d59; }
+    .source a { color: #0075de; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>찍은 뒤에 각도를 바꾼다 — 삼성 갤럭시 '리컴포즈' 개발 중</h1>
+    <p class="date">2026년 12월 1일</p>
+
+    <img class="hero" src="images/galaxy-recompose.webp">
+
+    <p>사진을 찍은 뒤에 "아, 저쪽에서 찍을 걸" 하고 아쉬웠던 적 있으시죠? 삼성이 그 아쉬움을 AI로 없애는 기능을 개발 중입니다. 이미 찍은 사진의 촬영 각도와 원근감까지 바꿔주는 '리컴포즈(Recompose)'입니다. 갤럭시 S26 울트라에 들어간 원(One) UI 9.5 첫 번째 베타 버전의 소프트웨어 코드를 분석하다가 발견됐습니다.</p>
+
+    <p>정면에서 찍은 사진을 비스듬한 측면에서 찍은 것처럼 바꾸거나, 피사체와 배경 사이의 거리감을 조절하는 식입니다. 손가락 하나로 화면을 움직여 원근감을 바꾸고, 두 손가락으로 사진을 이동하거나 확대·축소, 회전할 수 있습니다. 영화 촬영 기법인 '달리 줌'처럼 조절 막대를 이용해 배경에 있는 사물이 더 가깝거나 멀리 있는 것처럼 표현하는 것도 가능합니다.</p>
+
+    <ul>
+      <li>먼저 스마트폰 안에서 '스페이셜 코어'라는 소프트웨어가 평면 사진을 3차원 공간으로 재구성합니다. 이 과정은 인터넷 연결 없이 폰 안에서 이뤄집니다.</li>
+      <li>사용자가 재구성된 3차원 공간에서 원하는 촬영 각도를 고르면, 원본 사진과 각도 정보가 삼성 클라우드로 전송됩니다.</li>
+      <li>클라우드의 생성형 AI가 원본 사진에 담기지 않은 부분을 만들어 채우면서 최종 사진을 완성합니다. 그래서 기능을 쓰려면 인터넷 연결과 삼성 계정이 필요합니다.</li>
+    </ul>
+
+    <p>다만 아직은 개발 중인 기능이라 제약도 있습니다. 사진의 짧은 변이 최소 500픽셀 이상이어야 하고, 지나치게 가로 또는 세로로 긴 사진은 편집이 어려울 것으로 보입니다. 고해상도 사진도 처리 과정에서 1200만 화소로 축소될 가능성이 있습니다.</p>
+
+    <p>가장 중요한 건, 아직 출시 여부와 시기, 지원 기기가 확인되지 않았다는 점입니다. 삼성전자는 이 기능을 공식 발표하지 않았습니다. 갤럭시 S26 울트라는 3차원 재구성에 필요한 조건은 갖추고 있지만, 기능에 필요한 갤럭시 AI 버전이 달라 아직 리컴포즈를 켜지 못했다고 합니다. 내년 초 출시가 예상되는 갤럭시 S27 시리즈를 통해 정식으로 선보일 가능성도 거론됩니다. 기존 갤럭시 제품에도 소프트웨어 업데이트로 제공될지는 아직 모릅니다.</p>
+
+    <p>지금까지 갤럭시 AI는 사진 속 인물이나 사물을 지우거나, 위치와 크기를 바꾸고, 배경을 넓히는 식으로 사진 '안의 요소'를 고쳐줬습니다. 리컴포즈가 나오면 사진 자체를 찍은 위치와 각도까지 바꾸는 단계로 넘어가게 됩니다. "그때 그 자리에서 찍었더라면" 하는 아쉬움을, 찍은 뒤에도 되돌릴 수 있게 되는 셈입니다.</p>
+
+    <p class="source">출처: <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01262806645650968">이데일리 — "사진 찍은 뒤 촬영각 바꾼다"…삼성, 새 AI 개발하나</a></p>
+  </div>
+</body>
+</html>
